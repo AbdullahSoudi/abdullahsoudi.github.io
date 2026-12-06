@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="355" viewBox="0 0 1200 355" role="img" aria-labelledby="title desc">
+  <title id="title">SWE Jobs — from discovery to Telegram</title>
+  <desc id="desc">LinkedIn production feed, freshness and role classification, SQLite durable outbox, and Telegram delivery. Click the image to open TechJobs0.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e30"/><stop offset="1" stop-color="#0c1721"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#68c5fb"/><stop offset="1" stop-color="#67dfb0"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#93b3cb" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="353" rx="22" fill="url(#bg)" stroke="#3b5063"/>
+  <rect x="1" y="1" width="1198" height="353" rx="22" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="42" font-size="14" font-family="monospace" letter-spacing="1.8" fill="#8fb3ca">AUTOMATION / DELIVERY PIPELINE</text>
+    <text x="38" y="84" font-size="37" font-weight="700" fill="#f0f6fc">SWE Jobs</text>
+    <text x="40" y="110" font-size="18" fill="#b4c9d8">Fresh software jobs → organized Telegram alerts</text>
+    <g transform="translate(0 133)">
+      <g transform="translate(40 0)">
+        <rect width="250" height="137" rx="15" fill="#142435" stroke="#365166"/>
+        <text x="16" y="25" font-family="monospace" font-size="12.5" letter-spacing=".6" fill="#80c8ef">01 / DISCOVER</text>
+        <g transform="translate(211 11)" fill="none" stroke="#80c8ef" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 3h18v5H2zM2 12h18v5H2zM6 5.5h.1M6 14.5h.1"/></g>
+        <text x="16" y="59" font-size="23" font-weight="700" fill="#f2f6fb">Job sources</text>
+        <text x="16" y="91" font-size="16.5" fill="#bacfdf">LinkedIn live feed</text><text x="16" y="114" font-size="16.5" fill="#bacfdf">Other sources in shadow</text>
+      </g>
+<g transform="translate(330 0)">
+        <rect width="250" height="137" rx="15" fill="#142435" stroke="#365166"/>
+        <text x="16" y="25" font-family="monospace" font-size="12.5" letter-spacing=".6" fill="#80c8ef">02 / FILTER &amp; ROUTE</text>
+        <g transform="translate(211 11)" fill="none" stroke="#80c8ef" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 3h18l-7 8v6l-4 3v-9z"/></g>
+        <text x="16" y="59" font-size="23" font-weight="700" fill="#f2f6fb">Freshness gate</text>
+        <text x="16" y="91" font-size="16.5" fill="#bacfdf">Reject stale &amp; duplicate</text><text x="16" y="114" font-size="16.5" fill="#bacfdf">Classify tech roles</text>
+      </g>
+<g transform="translate(620 0)">
+        <rect width="250" height="137" rx="15" fill="#142435" stroke="#365166"/>
+        <text x="16" y="25" font-family="monospace" font-size="12.5" letter-spacing=".6" fill="#80c8ef">03 / PERSIST</text>
+        <g transform="translate(211 11)" fill="none" stroke="#80c8ef" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="11" cy="4.5" rx="9" ry="3.5"/><path d="M2 4.5v12c0 5 18 5 18 0v-12M2 10.5c0 5 18 5 18 0"/></g>
+        <text x="16" y="59" font-size="23" font-weight="700" fill="#f2f6fb">SQLite outbox</text>
+        <text x="16" y="91" font-size="16.5" fill="#bacfdf">Durable delivery state</text><text x="16" y="114" font-size="16.5" fill="#bacfdf">Bounded retry handling</text>
+      </g>
+<g transform="translate(910 0)">
+        <rect width="250" height="137" rx="15" fill="#142435" stroke="#438b80"/>
+        <text x="16" y="25" font-family="monospace" font-size="12.5" letter-spacing=".6" fill="#80e5be">04 / DELIVER</text>
+        <g transform="translate(211 11)" fill="none" stroke="#80e5be" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m2 10 19-8-4 19-6-6-4 3 1-7 10-6"/></g>
+        <text x="16" y="59" font-size="23" font-weight="700" fill="#f2f6fb">Telegram topics</text>
+        <text x="16" y="91" font-size="16.5" fill="#bacfdf">Backend · Frontend</text><text x="16" y="114" font-size="16.5" fill="#bacfdf">Data &amp; AI · Other tech</text>
+      </g>
+      <path d="M295 68h27m-9-8 9 8-9 8" stroke="url(#accent)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M585 68h27m-9-8 9 8-9 8" stroke="url(#accent)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M875 68h27m-9-8 9 8-9 8" stroke="url(#accent)" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(40 289)">
+      <rect width="1120" height="47" rx="13" fill="#133443" stroke="#37697e"/>
+      <circle cx="25" cy="23.5" r="13" fill="#229ed9"/>
+      <path d="m16 23 17-7-4 16-5-5-4 2 1-6 8-5" fill="#fff"/>
+      <text x="48" y="29.5" font-size="18" font-weight="700" fill="#e3f1f8">Join the Telegram community</text>
+      <text x="1097" y="29.5" text-anchor="end" font-family="monospace" font-size="17.5" fill="#8fd7f9">t.me/TechJobs0 ↗</text>
+    </g>
+  </g>
+</svg>
